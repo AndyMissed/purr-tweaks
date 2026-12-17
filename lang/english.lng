@@ -1,0 +1,9 @@
+STR_GRF_NAME	  :AndyMissed's PURR Tweaks v1.0r0
+STR_GRF_DESCRIPTION  :{}Tweaks the PURR trackset by modifying the curve speed multiplier and adding maglev acceleration. Fully configurable.{}{}{RED}This NewGRF will not load properly unless it is placed below PURR/NUTS in the list.{}{}{BLACK}License: GPL v3.0
+STR_GRF_URL  :https://github.com/AndyMissed/purr-tweaks
+
+STR_MIN_VER_REQUIREMENT  :{}This NewGRF requires OpenTTD version 12.0 or later.
+STR_NEWGRF_REQUIREMENT  :{}This NewGRF requires either NUTS or PURR to function.
+
+STR_CONFIG_CSM_PURR  :Curve Speed Multiplier of PURR tracks
+STR_CONFIG_CSM_PURR_DESC  :Default: 9{}Minimum: 0{}Max: 255{}PURR Default: 0{}{}{YELLOW}Formula for the curve speed multiplier is 27.5×(value+2) in MPH for a curve length of 1.

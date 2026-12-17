@@ -1,0 +1,80 @@
+// AndyMissed's PURR Tweaks
+// Made in NML, licensed under GPL v3.0
+// https://github.com/AndyMissed/purr-tweaks
+
+grf {
+    grfid: "AMc\02";
+    name: string(STR_GRF_NAME);
+    desc: string(STR_GRF_DESCRIPTION);
+    version: 0;
+    min_compatible_version: 0;
+    url: string(STR_GRF_URL);
+
+    param {
+        config_csm_purr {
+            type: int;
+            name: string(STR_CONFIG_CSM_PURR);
+            desc: string(STR_CONFIG_CSM_PURR_DESC);
+            min_value: 0;
+            max_value: 255;
+            def_value: 9;
+        }
+    }
+}
+
+if (ttd_platform != PLATFORM_OPENTTD || openttd_version < version_openttd(12, 0)) {
+    error(FATAL, REQUIRES_OPENTTD, string(STR_MIN_VER_REQUIREMENT));
+    exit;
+}
+
+if (!grf_future_status("VB\02\02") && !grf_future_status("HA\01\01")) {
+    error(FATAL, string(STR_NEWGRF_REQUIREMENT));
+}
+
+railtypetable {
+    UNI1,
+    UNI2,
+    UNI3,
+    UNI4,
+    UNI5
+}
+
+item (FEAT_RAILTYPES, univrail1) {
+    property {
+        label: "UNI1";
+        curve_speed_multiplier:  config_csm_purr;
+        acceleration_model:      ACC_MODEL_MAGLEV;
+    }
+}
+
+item (FEAT_RAILTYPES, univrail2) {
+    property {
+        label: "UNI2";
+        curve_speed_multiplier:  config_csm_purr;
+        acceleration_model:      ACC_MODEL_MAGLEV;
+    }
+}
+
+item (FEAT_RAILTYPES, univrail3) {
+    property {
+        label: "UNI3";
+        curve_speed_multiplier:  config_csm_purr;
+        acceleration_model:      ACC_MODEL_MAGLEV;
+    }
+}
+
+item (FEAT_RAILTYPES, univrail4) {
+    property {
+        label: "UNI4";
+        curve_speed_multiplier:  config_csm_purr;
+        acceleration_model:      ACC_MODEL_MAGLEV;
+    }
+}
+
+item (FEAT_RAILTYPES, univrail5) {
+    property {
+        label: "UNI5";
+        curve_speed_multiplier:  config_csm_purr;
+        acceleration_model:      ACC_MODEL_MAGLEV;
+    }
+}
